@@ -20,4 +20,4 @@ resource "aws_instance" "sample_server" {
   tags = {
     Name = "ExampleAppServerInstance"
   }
-} #comment added to test github and git command
+} #new commit to hashout from rahul branch
