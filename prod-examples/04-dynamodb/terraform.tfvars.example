@@ -1,0 +1,6 @@
+account_id  = "123456789012" # Replace with your sandbox account ID.
+project     = "nnstore"
+environment = "dev"
+region      = "ap-south-1"
+
+deletion_protection = true

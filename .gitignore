@@ -1,0 +1,27 @@
+# Terraform working data, local backend settings and input values
+.terraform/
+*.tfstate*
+.terraform.tfstate.lock.info
+*.tfvars
+*.tfvars.json
+*.tfbackend
+*.tfplan
+*.plan
+tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+# Commit .terraform.lock.hcl for each runnable example.
+
+.env
+.env.*
+*.pem
+*.key
+terraform_ec2_key*
+terraform-demo*
+.DS_Store
