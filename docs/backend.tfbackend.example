@@ -1,0 +1,6 @@
+bucket              = "replace-with-state-bucket-name"
+key                 = "nnstore/dev/ap-south-1/03-s3/terraform.tfstate"
+region              = "ap-south-1"
+allowed_account_ids = ["123456789012"]
+encrypt             = true
+use_lockfile        = true
